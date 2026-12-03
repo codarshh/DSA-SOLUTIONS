@@ -71,3 +71,4 @@
 | 69 | [Check if All A's Appears Before All B's](./LeetCode/Easy/Check%20if%20All%20A's%20Appears%20Before%20All%20B's) | [LeetCode](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Easy | 22 Nov 2026 | 08:46 am |
 | 70 | [Duplicate Zeros](./LeetCode/Easy/Duplicate%20Zeros) | [LeetCode](https://leetcode.com/problems/duplicate-zeros/) | Easy | 25 Nov 2026 | 09:35 am |
 | 71 | [Ugly Number](./LeetCode/Easy/Ugly%20Number) | [LeetCode](https://leetcode.com/problems/ugly-number/) | Easy | 01 Dec 2026 | 10:38 pm |
+| 72 | [Valid Palindrome](./LeetCode/Easy/Valid%20Palindrome) | [LeetCode](https://leetcode.com/problems/valid-palindrome/) | Easy | 03 Dec 2026 | 04:45 pm |
