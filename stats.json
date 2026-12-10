@@ -1,11 +1,11 @@
 {
-  "totalSolved": 74,
+  "totalSolved": 75,
   "currentStreak": 1,
   "maxStreak": 30,
-  "lastSyncDate": "2026-12-08",
+  "lastSyncDate": "2026-12-10",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 37,
+    "easy": 38,
     "medium": 29,
     "hard": 7,
     "basic": 1
@@ -84,7 +84,8 @@
     "LeetCode_Ugly_Number": true,
     "LeetCode_Valid_Palindrome": true,
     "LeetCode_Merge_Strings_Alternately": true,
-    "LeetCode_Count_the_Digits_That_Divide_a_Number": true
+    "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
+    "LeetCode_Counting_Bits": true
   },
   "activityHistory": {
     "2026-09-27": 2,
@@ -138,9 +139,10 @@
     "2026-12-01": 1,
     "2026-12-03": 1,
     "2026-12-05": 1,
-    "2026-12-08": 1
+    "2026-12-08": 1,
+    "2026-12-10": 1
   },
   "todayProblems": [
-    "Count the Digits That Divide a Number"
+    "Counting Bits"
   ]
 }
