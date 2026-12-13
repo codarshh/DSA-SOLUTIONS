@@ -75,3 +75,4 @@
 | 73 | [Merge Strings Alternately](./LeetCode/Easy/Merge%20Strings%20Alternately) | [LeetCode](https://leetcode.com/problems/merge-strings-alternately/) | Easy | 05 Dec 2026 | 06:29 pm |
 | 74 | [Count the Digits That Divide a Number](./LeetCode/Easy/Count%20the%20Digits%20That%20Divide%20a%20Number) | [LeetCode](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | 08 Dec 2026 | 10:09 pm |
 | 75 | [Counting Bits](./LeetCode/Easy/Counting%20Bits) | [LeetCode](https://leetcode.com/problems/counting-bits/) | Easy | 10 Dec 2026 | 12:09 pm |
+| 76 | [Replace All Digits with Characters](./LeetCode/Easy/Replace%20All%20Digits%20with%20Characters) | [LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | 13 Dec 2026 | 10:16 pm |
