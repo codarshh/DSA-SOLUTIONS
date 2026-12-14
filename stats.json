@@ -1,12 +1,12 @@
 {
-  "totalSolved": 76,
-  "currentStreak": 1,
+  "totalSolved": 77,
+  "currentStreak": 2,
   "maxStreak": 30,
-  "lastSyncDate": "2026-12-13",
+  "lastSyncDate": "2026-12-14",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 39,
-    "medium": 29,
+    "medium": 30,
     "hard": 7,
     "basic": 1
   },
@@ -86,7 +86,8 @@
     "LeetCode_Merge_Strings_Alternately": true,
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
     "LeetCode_Counting_Bits": true,
-    "LeetCode_Replace_All_Digits_with_Characters": true
+    "LeetCode_Replace_All_Digits_with_Characters": true,
+    "LeetCode_Fruit_Into_Baskets": true
   },
   "activityHistory": {
     "2026-09-27": 2,
@@ -142,9 +143,10 @@
     "2026-12-05": 1,
     "2026-12-08": 1,
     "2026-12-10": 1,
-    "2026-12-13": 1
+    "2026-12-13": 1,
+    "2026-12-14": 1
   },
   "todayProblems": [
-    "Replace All Digits with Characters"
+    "Fruit Into Baskets"
   ]
 }
