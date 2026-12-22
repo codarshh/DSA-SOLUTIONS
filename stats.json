@@ -1,14 +1,14 @@
 {
-  "totalSolved": 79,
-  "currentStreak": 1,
+  "totalSolved": 80,
+  "currentStreak": 2,
   "maxStreak": 30,
-  "lastSyncDate": "2026-12-21",
+  "lastSyncDate": "2026-12-22",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 39,
     "medium": 31,
     "hard": 7,
-    "basic": 2
+    "basic": 3
   },
   "syncedProblems": {
     "LeetCode_Rotate_List": true,
@@ -89,7 +89,8 @@
     "LeetCode_Replace_All_Digits_with_Characters": true,
     "LeetCode_Fruit_Into_Baskets": true,
     "LeetCode_Minimum_Size_Subarray_Sum": true,
-    "GeeksForGeeks_Print_n_to_1_Without_Loop": true
+    "GeeksForGeeks_Print_n_to_1_Without_Loop": true,
+    "GeeksForGeeks_1_to_n_Without_Loop": true
   },
   "activityHistory": {
     "2026-09-27": 2,
@@ -147,9 +148,10 @@
     "2026-12-10": 1,
     "2026-12-13": 1,
     "2026-12-14": 2,
-    "2026-12-21": 1
+    "2026-12-21": 1,
+    "2026-12-22": 1
   },
   "todayProblems": [
-    "Print n to 1 Without Loop"
+    "1 to n Without Loop"
   ]
 }
