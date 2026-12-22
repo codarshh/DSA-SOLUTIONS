@@ -81,3 +81,4 @@
 | 79 | [Print n to 1 Without Loop](./GeeksForGeeks/Basic/Print%20n%20to%201%20Without%20Loop) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/print-n-to-1-without-loop/1) | Basic | 21 Dec 2026 | 08:45 am |
 | 80 | [1 to n Without Loop](./GeeksForGeeks/Basic/1%20to%20n%20Without%20Loop) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/print-1-to-n-without-using-loops3621/1) | Basic | 22 Dec 2026 | 08:16 am |
 | 81 | [Sum of Natural Numbers](./GeeksForGeeks/Medium/Sum%20of%20Natural%20Numbers) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-coding2452/1) | Medium | 22 Dec 2026 | 08:27 am |
+| 82 | [Nth Even Fibonacci](./GeeksForGeeks/Basic/Nth%20Even%20Fibonacci) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/nth-even-fibonacci-number1119/1) | Basic | 22 Dec 2026 | 09:48 am |

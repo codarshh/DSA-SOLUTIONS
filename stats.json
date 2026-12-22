@@ -1,14 +1,14 @@
 {
-  "totalSolved": 81,
+  "totalSolved": 82,
   "currentStreak": 2,
   "maxStreak": 30,
   "lastSyncDate": "2026-12-22",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 39,
     "medium": 32,
     "hard": 7,
-    "basic": 3
+    "basic": 4
   },
   "syncedProblems": {
     "LeetCode_Rotate_List": true,
@@ -91,7 +91,8 @@
     "LeetCode_Minimum_Size_Subarray_Sum": true,
     "GeeksForGeeks_Print_n_to_1_Without_Loop": true,
     "GeeksForGeeks_1_to_n_Without_Loop": true,
-    "GeeksForGeeks_Sum_of_Natural_Numbers": true
+    "GeeksForGeeks_Sum_of_Natural_Numbers": true,
+    "GeeksForGeeks_Nth_Even_Fibonacci": true
   },
   "activityHistory": {
     "2026-09-27": 2,
@@ -150,10 +151,11 @@
     "2026-12-13": 1,
     "2026-12-14": 2,
     "2026-12-21": 1,
-    "2026-12-22": 2
+    "2026-12-22": 3
   },
   "todayProblems": [
     "1 to n Without Loop",
-    "Sum of Natural Numbers"
+    "Sum of Natural Numbers",
+    "Nth Even Fibonacci"
   ]
 }
