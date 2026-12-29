@@ -1,12 +1,12 @@
 {
-  "totalSolved": 82,
-  "currentStreak": 2,
+  "totalSolved": 83,
+  "currentStreak": 1,
   "maxStreak": 30,
-  "lastSyncDate": "2026-12-22",
-  "todayCount": 3,
+  "lastSyncDate": "2026-12-29",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 39,
-    "medium": 32,
+    "medium": 33,
     "hard": 7,
     "basic": 4
   },
@@ -92,7 +92,8 @@
     "GeeksForGeeks_Print_n_to_1_Without_Loop": true,
     "GeeksForGeeks_1_to_n_Without_Loop": true,
     "GeeksForGeeks_Sum_of_Natural_Numbers": true,
-    "GeeksForGeeks_Nth_Even_Fibonacci": true
+    "GeeksForGeeks_Nth_Even_Fibonacci": true,
+    "GeeksForGeeks_Ways_to_Reach_the_n'th_Stair": true
   },
   "activityHistory": {
     "2026-09-27": 2,
@@ -151,11 +152,10 @@
     "2026-12-13": 1,
     "2026-12-14": 2,
     "2026-12-21": 1,
-    "2026-12-22": 3
+    "2026-12-22": 3,
+    "2026-12-29": 1
   },
   "todayProblems": [
-    "1 to n Without Loop",
-    "Sum of Natural Numbers",
-    "Nth Even Fibonacci"
+    "Ways to Reach the n'th Stair"
   ]
 }
