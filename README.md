@@ -83,3 +83,4 @@
 | 81 | [Sum of Natural Numbers](./GeeksForGeeks/Medium/Sum%20of%20Natural%20Numbers) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-coding2452/1) | Medium | 22 Dec 2026 | 08:27 am |
 | 82 | [Nth Even Fibonacci](./GeeksForGeeks/Basic/Nth%20Even%20Fibonacci) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/nth-even-fibonacci-number1119/1) | Basic | 22 Dec 2026 | 09:48 am |
 | 83 | [Ways to Reach the n'th Stair](./GeeksForGeeks/Medium/Ways%20to%20Reach%20the%20n'th%20Stair) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-ways-to-reach-the-nth-stair-1587115620/1) | Medium | 29 Dec 2026 | 09:40 am |
+| 84 | [Palindrome String](./GeeksForGeeks/Basic/Palindrome%20String) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/palindrome-string0817/1) | Basic | 29 Dec 2026 | 09:41 am |

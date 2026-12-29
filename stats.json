@@ -1,14 +1,14 @@
 {
-  "totalSolved": 83,
+  "totalSolved": 84,
   "currentStreak": 1,
   "maxStreak": 30,
   "lastSyncDate": "2026-12-29",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 39,
     "medium": 33,
     "hard": 7,
-    "basic": 4
+    "basic": 5
   },
   "syncedProblems": {
     "LeetCode_Rotate_List": true,
@@ -93,7 +93,8 @@
     "GeeksForGeeks_1_to_n_Without_Loop": true,
     "GeeksForGeeks_Sum_of_Natural_Numbers": true,
     "GeeksForGeeks_Nth_Even_Fibonacci": true,
-    "GeeksForGeeks_Ways_to_Reach_the_n'th_Stair": true
+    "GeeksForGeeks_Ways_to_Reach_the_n'th_Stair": true,
+    "GeeksForGeeks_Palindrome_String": true
   },
   "activityHistory": {
     "2026-09-27": 2,
@@ -153,9 +154,10 @@
     "2026-12-14": 2,
     "2026-12-21": 1,
     "2026-12-22": 3,
-    "2026-12-29": 1
+    "2026-12-29": 2
   },
   "todayProblems": [
-    "Ways to Reach the n'th Stair"
+    "Ways to Reach the n'th Stair",
+    "Palindrome String"
   ]
 }
