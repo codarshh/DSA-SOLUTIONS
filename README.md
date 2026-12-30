@@ -85,3 +85,4 @@
 | 83 | [Ways to Reach the n'th Stair](./GeeksForGeeks/Medium/Ways%20to%20Reach%20the%20n'th%20Stair) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-ways-to-reach-the-nth-stair-1587115620/1) | Medium | 29 Dec 2026 | 09:40 am |
 | 84 | [Palindrome String](./GeeksForGeeks/Basic/Palindrome%20String) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/palindrome-string0817/1) | Basic | 29 Dec 2026 | 09:41 am |
 | 85 | [Count Ways with 3 Moves](./GeeksForGeeks/Easy/Count%20Ways%20with%203%20Moves) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-number-of-hops-1587115620/1) | Easy | 30 Dec 2026 | 08:58 am |
+| 86 | [All Subsequences of String](./GeeksForGeeks/Medium/All%20Subsequences%20of%20String) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/power-set4302/1) | Medium | 30 Dec 2026 | 09:38 am |
