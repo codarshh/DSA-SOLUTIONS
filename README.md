@@ -86,3 +86,4 @@
 | 84 | [Palindrome String](./GeeksForGeeks/Basic/Palindrome%20String) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/palindrome-string0817/1) | Basic | 29 Dec 2026 | 09:41 am |
 | 85 | [Count Ways with 3 Moves](./GeeksForGeeks/Easy/Count%20Ways%20with%203%20Moves) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-number-of-hops-1587115620/1) | Easy | 30 Dec 2026 | 08:58 am |
 | 86 | [All Subsequences of String](./GeeksForGeeks/Medium/All%20Subsequences%20of%20String) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/power-set4302/1) | Medium | 30 Dec 2026 | 09:38 am |
+| 87 | [Subsequence with Sum K](./GeeksForGeeks/Medium/Subsequence%20with%20Sum%20K) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/check-if-there-exists-a-subsequence-with-sum-k/1) | Medium | 31 Dec 2026 | 08:19 am |
