@@ -1,12 +1,12 @@
 {
-  "totalSolved": 87,
-  "currentStreak": 3,
+  "totalSolved": 88,
+  "currentStreak": 4,
   "maxStreak": 30,
-  "lastSyncDate": "2026-12-31",
+  "lastSyncDate": "2027-01-01",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 40,
-    "medium": 35,
+    "medium": 36,
     "hard": 7,
     "basic": 5
   },
@@ -97,7 +97,8 @@
     "GeeksForGeeks_Palindrome_String": true,
     "GeeksForGeeks_Count_Ways_with_3_Moves": true,
     "GeeksForGeeks_All_Subsequences_of_String": true,
-    "GeeksForGeeks_Subsequence_with_Sum_K": true
+    "GeeksForGeeks_Subsequence_with_Sum_K": true,
+    "GeeksForGeeks_Target_Sum_Combinations": true
   },
   "activityHistory": {
     "2026-09-27": 2,
@@ -159,9 +160,10 @@
     "2026-12-22": 3,
     "2026-12-29": 2,
     "2026-12-30": 2,
-    "2026-12-31": 1
+    "2026-12-31": 1,
+    "2027-01-01": 1
   },
   "todayProblems": [
-    "Subsequence with Sum K"
+    "Target Sum Combinations"
   ]
 }
